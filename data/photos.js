@@ -10,6 +10,16 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-16-video-4", video: "ad32b5d94377f1d86029949e968d6980", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ad32b5d94377f1d86029949e968d6980/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ad32b5d94377f1d86029949e968d6980/iframe", date: "2026-09-16",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-16-peace-in-christ" },
+  { id: "album-2026-09-16-video-5", video: "08d088004598e58b0c7ebec9995d9c0c", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/08d088004598e58b0c7ebec9995d9c0c/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/08d088004598e58b0c7ebec9995d9c0c/iframe", date: "2026-09-16",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-16-peace-in-christ" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-16-1", src: "photos/album-2026-09-16-1.jpg", date: "2026-09-16",
     caption: "", location: "Mexico MTC",
     letterId: "2026-09-16-peace-in-christ" },
