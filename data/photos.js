@@ -10,6 +10,12 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-02-video-1", video: "5a3ff515dc73ef5b3e5ca2f398cf7d4e", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5a3ff515dc73ef5b3e5ca2f398cf7d4e/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5a3ff515dc73ef5b3e5ca2f398cf7d4e/iframe", date: "2026-11-02",
+    caption: "", location: "Flores",
+    letterId: "2026-11-02-i-told-you-i-wouldnt-kill-you" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-29-video-4", video: "99e5bea3991aac761258db91c9194083", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/99e5bea3991aac761258db91c9194083/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/99e5bea3991aac761258db91c9194083/iframe", date: "2026-10-29",
     caption: "", location: "Flores",
