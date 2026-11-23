@@ -9,6 +9,38 @@
 
 window.PHOTOS = [
 
+  // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-02-1", src: "photos/album-2026-09-02-1.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-2", src: "photos/album-2026-09-02-2.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-3", src: "photos/album-2026-09-02-3.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-4", src: "photos/album-2026-09-02-4.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-5", src: "photos/album-2026-09-02-5.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-6", src: "photos/album-2026-09-02-6.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-7", src: "photos/album-2026-09-02-7.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-8", src: "photos/album-2026-09-02-8.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-9", src: "photos/album-2026-09-02-9.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+  { id: "album-2026-09-02-10", src: "photos/album-2026-09-02-10.jpg", date: "2026-09-02",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-02-moc-in-the-top-pock" },
+
   // ---- 2026-11-16 · First Baptism 🥳 ----
   { id: "2026-11-16-1", src: "photos/2026-11-16-1.jpg", date: "2026-11-16",
     caption: "", location: "Nicoya",
