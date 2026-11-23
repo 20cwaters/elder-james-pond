@@ -10,6 +10,12 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-29-video-4", video: "99e5bea3991aac761258db91c9194083", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/99e5bea3991aac761258db91c9194083/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/99e5bea3991aac761258db91c9194083/iframe", date: "2026-10-29",
+    caption: "", location: "Flores",
+    letterId: "2026-10-29-gozo-pack" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-29-video-1", video: "b96214a3931fc90cbbb6fd59270d4d53", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b96214a3931fc90cbbb6fd59270d4d53/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b96214a3931fc90cbbb6fd59270d4d53/iframe", date: "2026-10-29",
     caption: "", location: "Flores",
