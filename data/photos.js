@@ -10,6 +10,20 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-19-video-1", video: "f8bfc61b003a155db292b8840c4e4e52", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/f8bfc61b003a155db292b8840c4e4e52/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/f8bfc61b003a155db292b8840c4e4e52/iframe", date: "2026-10-19",
+    caption: "", location: "Flores",
+    letterId: "2026-10-19-aztec-soup-nah" },
+  { id: "album-2026-10-19-video-2", video: "3f5d4aaaee2adaeb745a8db680b162b1", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/3f5d4aaaee2adaeb745a8db680b162b1/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/3f5d4aaaee2adaeb745a8db680b162b1/iframe", date: "2026-10-19",
+    caption: "", location: "Flores",
+    letterId: "2026-10-19-aztec-soup-nah" },
+  { id: "album-2026-10-19-video-3", video: "432d7b66d0d7de93d8f8a5a81f2c9beb", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/432d7b66d0d7de93d8f8a5a81f2c9beb/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/432d7b66d0d7de93d8f8a5a81f2c9beb/iframe", date: "2026-10-19",
+    caption: "", location: "Flores",
+    letterId: "2026-10-19-aztec-soup-nah" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-12-video-1", video: "96f9d735ded38238cb99b69323337539", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/96f9d735ded38238cb99b69323337539/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/96f9d735ded38238cb99b69323337539/iframe", date: "2026-10-12",
     caption: "", location: "Flores",
