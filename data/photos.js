@@ -10,6 +10,12 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-12-video-1", video: "96f9d735ded38238cb99b69323337539", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/96f9d735ded38238cb99b69323337539/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/96f9d735ded38238cb99b69323337539/iframe", date: "2026-10-12",
+    caption: "", location: "Flores",
+    letterId: "2026-10-12-no-spanish-no-problem" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-05-video-1", video: "c626f27bb4143771fde4d8f50b2de53f", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/c626f27bb4143771fde4d8f50b2de53f/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/c626f27bb4143771fde4d8f50b2de53f/iframe", date: "2026-10-05",
     caption: "", location: "Flores",
