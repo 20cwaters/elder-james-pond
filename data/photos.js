@@ -10,6 +10,27 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-09-1", src: "photos/album-2026-09-09-1.jpg", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+  { id: "album-2026-09-09-2", src: "photos/album-2026-09-09-2.jpg", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+  { id: "album-2026-09-09-3", src: "photos/album-2026-09-09-3.jpg", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+  { id: "album-2026-09-09-4", src: "photos/album-2026-09-09-4.jpg", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+  { id: "album-2026-09-09-5", src: "photos/album-2026-09-09-5.jpg", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+  { id: "album-2026-09-09-video-1", video: "2f6423bbadc2a4c66fd10cf1d95e7041", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/2f6423bbadc2a4c66fd10cf1d95e7041/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/2f6423bbadc2a4c66fd10cf1d95e7041/iframe", date: "2026-09-09",
+    caption: "", location: "Mexico MTC",
+    letterId: "2026-09-09-half-way-done-with-ccm" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-02-11", src: "photos/album-2026-09-02-11.jpg", date: "2026-09-02",
     caption: "", location: "Mexico MTC",
     letterId: "2026-09-02-moc-in-the-top-pock" },
