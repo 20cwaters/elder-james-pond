@@ -10,6 +10,21 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-28-1", src: "photos/album-2026-09-28-1.jpg", date: "2026-09-28",
+    caption: "", location: "Flores",
+    letterId: "2026-09-28-pura-vida" },
+  { id: "album-2026-09-28-2", src: "photos/album-2026-09-28-2.jpg", date: "2026-09-28",
+    caption: "", location: "Flores",
+    letterId: "2026-09-28-pura-vida" },
+  { id: "album-2026-09-28-3", src: "photos/album-2026-09-28-3.jpg", date: "2026-09-28",
+    caption: "", location: "Flores",
+    letterId: "2026-09-28-pura-vida" },
+  { id: "album-2026-09-28-video-1", video: "0f3145357e3f420c8d15f04306f8a2ed", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/0f3145357e3f420c8d15f04306f8a2ed/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/0f3145357e3f420c8d15f04306f8a2ed/iframe", date: "2026-09-28",
+    caption: "", location: "Flores",
+    letterId: "2026-09-28-pura-vida" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-19-1", src: "photos/album-2026-09-19-1.jpg", date: "2026-09-19",
     caption: "", location: "Mexico MTC",
     letterId: "" },
