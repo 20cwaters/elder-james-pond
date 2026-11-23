@@ -5,6 +5,36 @@
 
 window.LETTERS = [
   {
+    id: "2026-11-23-real-joy-comes-through-the-gospel",
+    title: "Real Joy Comes Through the Gospel",
+    date: "2026-11-23",
+    location: "Nicoya",
+    week: 13,
+    albumUrl: "https://photos.app.goo.gl/B26MFZGLfg2bpqnK7",
+    body: [
+      { type: "p", text: "Whats up everyone another week of heat in Nicoya! This week was crazy we grinded all week to find some new friends to pull up to church and then they decided they didn't want to come anymore 🙃 Still so many miracles in all the little things throughout the week." },
+      { type: "p", text: "Highlights" },
+      { type: "p", text: "- Our friend Consuelo finally got baptized this week! She had been in teaching for like 10 weeks but couldn't get baptized because she was living with someone, but with some crazy pacience she finally got moved away this week and got baptized, so fire. And now her old boyfriend wants to get baptized so hopefully that doesn't start some beef in the branch." },
+      { type: "p", text: "- Last Monday we got to hoop with the whole zone in Liberia and had some 5v5s going but it was blazing hot I think i lost about 10 pounds" },
+      { type: "p", text: "- Had a fire intercambio with Elder Nielson. Genuinely an insane day, we went to Martina Bustos, the most promete place ever. We found 19 people and put 2 on date for baptism. The place is just straight Nicaraguans who all want to be baptized. And I bought a fire Guanacaste hat with a horse tail on the back." },
+      { type: "p", text: "Lowlights" },
+      { type: "p", text: "- Me and Elder Hathaway grinded all week to find some new friends and thought we had a bunch of interested people and then Sunday morning rolls around and we stop by all their houses to bring em to church and they were all raging that we woke them up and 2 of our fechas dropped us 😢" },
+      { type: "p", text: "- Ate pig head, wasn't as bad as I thought it was gonna be" },
+      { type: "p", text: "- Got threatened with a machete for my phone" },
+      { type: "scripture", ref: "3 Nephi 27:11", text: "But if it be not built upon my gospel, and is built upon the works of men, or upon the works of the devil, verily I say unto you they have joy in their works for a season, and by and by the end cometh, and they are hewn down and cast into the fire, from whence there is no return." },
+      { type: "p", text: "I love the part of this verse that talks about when we follow the devil its not reak joy and will only last for a second before it goes away. I promise that real joy is found through the gospel of Jesus Christ, and that joy beats any of the works of the devil." },
+      { type: "p", text: "Email me it makes me happy 😊" }
+    ],
+    spiritualThought: {
+      title: "Real joy is found through the gospel",
+      intro: "",
+      scriptureRef: "3 Nephi 27:11",
+      scripture: "But if it be not built upon my gospel, and is built upon the works of men, or upon the works of the devil, verily I say unto you they have joy in their works for a season, and by and by the end cometh, and they are hewn down and cast into the fire, from whence there is no return."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-11-16-first-baptism",
     title: "First Baptism 🥳",
     date: "2026-11-16",
