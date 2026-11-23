@@ -10,6 +10,20 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-29-video-1", video: "b96214a3931fc90cbbb6fd59270d4d53", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b96214a3931fc90cbbb6fd59270d4d53/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b96214a3931fc90cbbb6fd59270d4d53/iframe", date: "2026-10-29",
+    caption: "", location: "Flores",
+    letterId: "2026-10-29-gozo-pack" },
+  { id: "album-2026-10-29-video-2", video: "c140d91a0f3beac3b533ae8529de2c0d", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/c140d91a0f3beac3b533ae8529de2c0d/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/c140d91a0f3beac3b533ae8529de2c0d/iframe", date: "2026-10-29",
+    caption: "", location: "Flores",
+    letterId: "2026-10-29-gozo-pack" },
+  { id: "album-2026-10-29-video-3", video: "ec23f61694b82008c50a5fbfc43e0ebe", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ec23f61694b82008c50a5fbfc43e0ebe/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ec23f61694b82008c50a5fbfc43e0ebe/iframe", date: "2026-10-29",
+    caption: "", location: "Flores",
+    letterId: "2026-10-29-gozo-pack" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-19-video-1", video: "f8bfc61b003a155db292b8840c4e4e52", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/f8bfc61b003a155db292b8840c4e4e52/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/f8bfc61b003a155db292b8840c4e4e52/iframe", date: "2026-10-19",
     caption: "", location: "Flores",
