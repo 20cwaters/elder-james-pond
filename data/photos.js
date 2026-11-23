@@ -10,6 +10,18 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-19-1", src: "photos/album-2026-09-19-1.jpg", date: "2026-09-19",
+    caption: "", location: "Mexico MTC",
+    letterId: "" },
+  { id: "album-2026-09-19-2", src: "photos/album-2026-09-19-2.jpg", date: "2026-09-19",
+    caption: "", location: "Mexico MTC",
+    letterId: "" },
+  { id: "album-2026-09-19-video-1", video: "3718705c89e0f715ca60ea5d77d31bae", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/3718705c89e0f715ca60ea5d77d31bae/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/3718705c89e0f715ca60ea5d77d31bae/iframe", date: "2026-09-19",
+    caption: "", location: "Mexico MTC",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-09-16-video-4", video: "ad32b5d94377f1d86029949e968d6980", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ad32b5d94377f1d86029949e968d6980/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ad32b5d94377f1d86029949e968d6980/iframe", date: "2026-09-16",
     caption: "", location: "Mexico MTC",
