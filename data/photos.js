@@ -9,6 +9,24 @@
 
 window.PHOTOS = [
 
+  // ---- Added by Jessie, Mom through the family link (2026-11-28) ----
+  { id: "family-2026-11-23-jessie-1", src: "photos/family-2026-11-23-jessie-1.jpg", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+  { id: "family-2026-11-23-jessie-2", src: "photos/family-2026-11-23-jessie-2.jpg", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+  { id: "family-2026-11-23-jessie-3", src: "photos/family-2026-11-23-jessie-3.jpg", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+  { id: "family-2026-11-23-jessie-4", src: "photos/family-2026-11-23-jessie-4.jpg", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+  { id: "family-2026-11-23-jessie-video-1", video: "24734c45a0bfca0170d24cfc6a9ac48c", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/24734c45a0bfca0170d24cfc6a9ac48c/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/24734c45a0bfca0170d24cfc6a9ac48c/iframe", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+
   // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-02-video-1", video: "5a3ff515dc73ef5b3e5ca2f398cf7d4e", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5a3ff515dc73ef5b3e5ca2f398cf7d4e/thumbnails/thumbnail.jpg?time=1s&height=720",
     embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/5a3ff515dc73ef5b3e5ca2f398cf7d4e/iframe", date: "2026-11-02",
