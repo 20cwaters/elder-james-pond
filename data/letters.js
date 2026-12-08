@@ -5,6 +5,39 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-08-a-christmas-dream",
+    title: "A Christmas Dream",
+    date: "2026-12-08",
+    location: "Nicoya",
+    week: 15,
+    albumUrl: "https://photos.app.goo.gl/B26MFZGLfg2bpqnK7",
+    body: [
+      { type: "p", text: "Whats up everyone, sorry I forgot to write an email last week so this one might be a little long. I was busy kicking it in my hammock on the beach 🌴🥥" },
+      { type: "p", text: "Highlights" },
+      { type: "p", text: "- We got to go to Playa Carillo last P day. I bought a hammock and chilled on the beach since we cant swim, so fire I think im gonna buy some land down there." },
+      { type: "p", text: "- We found this guy named Marlo yesterday who just moved into this brand new house. He is the most humble guy ever, he got gifted this house for a Christmas Dream and man he deserves it. He was practically homeless and raising these 4 kids who got left by there mom, and he was working in the fields to try and support them. And now he got gifted this house to raise these kids in and he is super interested in coming to church with us. I hope we can give him an even bigger Christmas miracle by helping him come closer to his Savior. Please pray for Marlo 🙏" },
+      { type: "p", text: "- There's this random homeless dude who is always on the bus, he doesn't speak Spanish he speaks some random native language and he just screams at people the whole bus ride, it's hilarious, pure intertainment" },
+      { type: "p", text: "- had some wine? Our branch president gave us Coyol that he makes by cutting down a palm tree and taking the juice out of it. Its like a mix of coconut water and pineapple juice. But apparently it doesn't have alc yet cause it's not fermented, idk it tasted a little off" },
+      { type: "p", text: "Lowlights" },
+      { type: "p", text: "- Our house blew up this week, the sink would not stop leaking water and the guy couldnt fix it so we had to move apartments. We were literally racing the water out as we're moving, so glad we got out of there that place smelt so bad" },
+      { type: "p", text: "- Thanksgiving aint really a thing here, had some ready pizza tho 😊" },
+      { type: "scripture", ref: "Romans 15:13", text: "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost." },
+      { type: "p", text: "In the mission you are able to do small things everyday like reading the scriptures and praying which invite the holy ghost into your day. I invite you guys to try and do the little things every day to have the spirit with you because when we do we truly have more hope, joy, and peace." },
+      { type: "p", text: "Shoutout Family and Oblock" },
+      { type: "p", text: "Email me 🫪🫪🫪" }
+    ],
+    spiritualThought: {
+      title: "Do the little things every day",
+      intro: "",
+      scriptureRef: "Romans 15:13",
+      scripture: "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost."
+    },
+    tagalog: [
+      { word: "Coyol", meaning: "he makes by cutting down a palm tree and taking the juice out of it. Its like a mix of coconut water and pineapple juice" }
+    ],
+    photos: []
+  },
+  {
     id: "2026-11-23-real-joy-comes-through-the-gospel",
     title: "Real Joy Comes Through the Gospel",
     date: "2026-11-23",
