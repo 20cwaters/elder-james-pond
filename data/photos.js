@@ -9,6 +9,26 @@
 
 window.PHOTOS = [
 
+  // ---- Added by Jessie, Mom through the family link (2026-12-08) ----
+  { id: "family-2026-12-08-jessie-1", src: "photos/family-2026-12-08-jessie-1.jpg", date: "2026-12-08",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-08-a-christmas-dream" },
+  { id: "family-2026-12-08-jessie-2", src: "photos/family-2026-12-08-jessie-2.jpg", date: "2026-12-08",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-08-a-christmas-dream" },
+  { id: "family-2026-12-08-jessie-video-1", video: "0c93b541ce3e09b1ae4f07bd44e8a4bb", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/0c93b541ce3e09b1ae4f07bd44e8a4bb/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/0c93b541ce3e09b1ae4f07bd44e8a4bb/iframe", date: "2026-12-08",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-08-a-christmas-dream" },
+  { id: "family-2026-12-08-jessie-video-2", video: "883a79a0ffecbce9faad671a90ffe234", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/883a79a0ffecbce9faad671a90ffe234/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/883a79a0ffecbce9faad671a90ffe234/iframe", date: "2026-12-08",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-08-a-christmas-dream" },
+  { id: "family-2026-12-08-jessie-video-3", video: "9e8f0ffc54705f3c9b6052bbb6239e83", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/9e8f0ffc54705f3c9b6052bbb6239e83/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/9e8f0ffc54705f3c9b6052bbb6239e83/iframe", date: "2026-12-08",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-08-a-christmas-dream" },
+
   // ---- From his Google Photos album (found 2026-12-02) ----
   { id: "album-2026-11-23-1", src: "photos/album-2026-11-23-1.jpg", date: "2026-11-23",
     caption: "", location: "Nicoya",
