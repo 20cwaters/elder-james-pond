@@ -9,6 +9,11 @@
 
 window.PHOTOS = [
 
+  // ---- From his Google Photos album (found 2026-12-11) ----
+  { id: "album-2026-11-23-2", src: "photos/album-2026-11-23-2.jpg", date: "2026-11-23",
+    caption: "", location: "Nicoya",
+    letterId: "2026-11-23-real-joy-comes-through-the-gospel" },
+
   // ---- Added by Jessie, Mom through the family link (2026-12-08) ----
   { id: "family-2026-12-08-jessie-1", src: "photos/family-2026-12-08-jessie-1.jpg", date: "2026-12-08",
     caption: "", location: "Nicoya",
