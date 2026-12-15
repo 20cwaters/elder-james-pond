@@ -5,6 +5,33 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-14-love-yourz",
+    title: "Love Yourz",
+    date: "2026-12-14",
+    location: "Nicoya",
+    week: 16,
+    albumUrl: "https://photos.app.goo.gl/B26MFZGLfg2bpqnK7",
+    body: [
+      { type: "p", text: "What up everyone, another week down in Nicoya. We got transfer news and me and Elder Hathaway are both staying here in Nicoya. Hopefully we will be able to keep finding new people here because everyone we talk to just gets mad us cause we talked to them last week to lol." },
+      { type: "p", text: "Highlights" },
+      { type: "p", text: "- We had Christmas Conference this week and it was hype. I was the Angel in the nativity and got to aura farm with a light getting shined on me." },
+      { type: "p", text: "- We got stopped by 6 cops with Aks in San Martin. They started checking our bags for drugs and all they could find was a Bible and Book of Mormon lol. And while that was happening our friend saw us and basically told them that they got bigger fish to fry." },
+      { type: "p", text: "Lowlights" },
+      { type: "p", text: "- Our recent convert worked with us all day Saturday and we walked quite a bit and then come Sunday morning his mom told us we killed him so he couldn't wake up for church" },
+      { type: "p", text: "- This week we confirmed the most people we have yet for church and come Sunday Morning all of our friends decided they wanted to sleep instead so no one came to church. Ticos are so lazy..." },
+      { type: "p", text: "My favorite song Love Yourz talks about how important it is to be grateful and how there is no life better than yours. When you have a positive mindset and focus on the blessings in your life rather than the struggles it genuinely makes such a big difference and makes us so much more happy. I know it sounds so simple but its not and something ive been trying to work on in my mission. I testify that when we seek for the little blessings God gives us in our lives we will be so much happier. There's no such thing as a life thats better than yours, love yourz." },
+      { type: "p", text: "Email me🎅" }
+    ],
+    spiritualThought: {
+      title: "Seek for the little blessings",
+      intro: "My favorite song Love Yourz talks about how important it is to be grateful and how there is no life better than yours.",
+      scriptureRef: "",
+      scripture: "When you have a positive mindset and focus on the blessings in your life rather than the struggles it genuinely makes such a big difference and makes us so much more happy. I know it sounds so simple but its not and something ive been trying to work on in my mission. I testify that when we seek for the little blessings God gives us in our lives we will be so much happier. There's no such thing as a life thats better than yours, love yourz."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-12-08-a-christmas-dream",
     title: "A Christmas Dream",
     date: "2026-12-08",
