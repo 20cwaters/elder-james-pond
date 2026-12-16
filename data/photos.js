@@ -9,6 +9,29 @@
 
 window.PHOTOS = [
 
+  // ---- Added by Jessie, Mom through the family link (2026-12-16) ----
+  { id: "family-2026-12-14-jessie-1", src: "photos/family-2026-12-14-jessie-1.jpg", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+  { id: "family-2026-12-14-jessie-2", src: "photos/family-2026-12-14-jessie-2.jpg", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+  { id: "family-2026-12-14-jessie-3", src: "photos/family-2026-12-14-jessie-3.jpg", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+  { id: "family-2026-12-14-jessie-video-1", video: "b28d72f3833be524d695fb26575c324b", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b28d72f3833be524d695fb26575c324b/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/b28d72f3833be524d695fb26575c324b/iframe", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+  { id: "family-2026-12-14-jessie-video-2", video: "211297aea470edbabc90ad2a5c77ad48", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/211297aea470edbabc90ad2a5c77ad48/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/211297aea470edbabc90ad2a5c77ad48/iframe", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+  { id: "family-2026-12-14-jessie-video-3", video: "6830b3950423e8fd54120729e2da3ab8", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/6830b3950423e8fd54120729e2da3ab8/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/6830b3950423e8fd54120729e2da3ab8/iframe", date: "2026-12-14",
+    caption: "", location: "Nicoya",
+    letterId: "2026-12-14-love-yourz" },
+
   // ---- From his Google Photos album (found 2026-12-11) ----
   { id: "album-2026-12-08-1", src: "photos/album-2026-12-08-1.jpg", date: "2026-12-08",
     caption: "", location: "Nicoya",
