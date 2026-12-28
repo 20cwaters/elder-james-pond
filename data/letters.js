@@ -5,6 +5,34 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-28-merry-christmas",
+    title: "Merry Christmas",
+    date: "2026-12-28",
+    location: "Nicoya",
+    week: 18,
+    albumUrl: "https://photos.app.goo.gl/B26MFZGLfg2bpqnK7",
+    body: [
+      { type: "p", text: "Feliz Navidad everyone, i hope you guys all had a great Christmas and enjoyed the snow, cause it was bloody hot hear. But it's been great telling people about the true purpose of Christmas, I hope you guys were all able to feel our Saviours love this past week." },
+      { type: "p", text: "Highlights" },
+      { type: "p", text: "- My boy Christian pulled up to church out of nowhere, such a miracle. He lives an hour away on the beach and has a desire to learn more about the church so now we get to visit him in Sámara this week and work on the beach" },
+      { type: "p", text: "- Had a fire cookout with our recent converts and grilled some meat on the fire" },
+      { type: "p", text: "- Copped a guitar for Christmas 🫪" },
+      { type: "p", text: "Lowlights" },
+      { type: "p", text: "- Being away from home during Christmas is hard, it's hard to not be with family and friends, but there's still so much Joy sharing about our Savior. Shoutout the fam and the O" },
+      { type: "p", text: "- I tried to dance at the ward Christmas party, it didn't work..." },
+      { type: "p", text: "I've been thinking alot about the atonement of Jesus Christ during this Christmas, and just how special it really is. Ive also been thinking alot about his name the Saviour. In this life we are hopeless with out our Saviour Jesus Christ, but through him we can have so much more peace in this life and more importantly the hope of a better place after this life. Jesus Christ has saved us from death and sin and given us the ultimate gift of eternal life. I testify that Jesus Christ lives and is our Saviour, turn to him for more hope in your life." },
+      { type: "p", text: "Email me 🐒🦧🙉" }
+    ],
+    spiritualThought: {
+      title: "Turn to him for more hope",
+      intro: "I've been thinking alot about the atonement of Jesus Christ during this Christmas, and just how special it really is.",
+      scriptureRef: "",
+      scripture: "Ive also been thinking alot about his name the Saviour. In this life we are hopeless with out our Saviour Jesus Christ, but through him we can have so much more peace in this life and more importantly the hope of a better place after this life. Jesus Christ has saved us from death and sin and given us the ultimate gift of eternal life. I testify that Jesus Christ lives and is our Saviour, turn to him for more hope in your life."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-12-14-love-yourz",
     title: "Love Yourz",
     date: "2026-12-14",
